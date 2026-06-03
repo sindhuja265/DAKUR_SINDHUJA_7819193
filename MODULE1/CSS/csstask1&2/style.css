@@ -1,0 +1,101 @@
+/* =========================
+   Body Styling
+========================= */
+
+body{
+    font-family: Arial;
+    margin: 20px;
+    background-color: #f2f2f2;
+}
+
+
+/* =========================
+   Welcome Banner
+========================= */
+
+#welcomeBanner{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* =========================
+   Highlight Class
+========================= */
+
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+}
+
+
+/* =========================
+   Form Styling
+========================= */
+
+form{
+    background-color: white;
+    padding: 40px;
+    width: 450px;
+    margin: auto;
+    border-radius: 20px;
+
+}
+
+
+/* =========================
+   Input Fields
+========================= */
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   Gallery Images
+========================= */
+
+.galleryImage{
+    border: 3px solid black;
+    width: 200px;
+    height: 150px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   Table Styling
+========================= */
+
+table{
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   Table Cells
+========================= */
+
+td{
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* =========================
+   Navigation Styling
+========================= */
+
+nav{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

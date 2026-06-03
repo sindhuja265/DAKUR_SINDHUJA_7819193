@@ -1,0 +1,92 @@
+<!-- Home Section -->
+<section id="home">
+
+    <h2>Event Registration Form</h2>
+
+    <p>
+        Register for upcoming community events.
+    </p>
+
+    <form onsubmit="document.getElementById('messageOutput').value='Registration Successful!'">
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+
+        <input type="text"
+               id="name"
+               name="name"
+               placeholder="Enter your full name"
+               required
+               autofocus>
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+        <br><br>
+
+        <!-- Date -->
+        <label for="date">Event Date:</label>
+
+        <input type="date"
+               id="date"
+               name="date"
+               required>
+
+        <br><br>
+
+        <!-- Event Type -->
+        <label for="eventType">Event Type:</label>
+
+        <select id="eventType"
+                name="eventType"
+                required>
+
+            <option value="">
+                Select Event
+            </option>
+
+            <option>
+                Music Festival
+            </option>
+
+            <option>
+                Sports Meet
+            </option>
+
+            <option>
+                Food Carnival
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Message -->
+        <label for="message">Message:</label>
+
+        <textarea id="message"
+                  name="message"
+                  placeholder="Enter your message">
+        </textarea>
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+        <br><br>
+
+        <!-- Output Message -->
+        <output id="messageOutput"></output>
+
+    </form>
+
+</section>

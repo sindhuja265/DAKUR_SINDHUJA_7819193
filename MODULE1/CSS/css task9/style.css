@@ -1,0 +1,380 @@
+/* =========================
+   Universal Selector
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   Body Styling
+========================= */
+
+body{
+    font-family: Arial;
+    background-color: #d9ecf5;
+    background-image: url("backgroundimg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#home{
+       text-align: center;
+
+}
+/*h1{
+     background: linear-gradient(to right, #003366, #66b3ff);
+     padding: 20px;
+}*/
+
+
+/* =========================
+   Element Selector
+========================= */
+
+h2{
+    color: rgb(5, 52, 112);
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   ID Selector
+========================= */
+
+#mainHeader{
+     background: linear-gradient(to right, #003366, #66b3ff);
+    color: white;
+    padding: 50px;
+    margin-top: -30px;
+    text-align: center;
+}
+
+
+/* =========================
+   Highlight Class
+========================= */
+
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+/* =========================
+   Form Styling
+========================= */
+
+form{
+    background-color: white;
+    padding: 50px;
+    width: 450px;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+
+/* =========================
+   Input Fields
+========================= */
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   Class Selector
+========================= */
+
+
+
+
+/* =========================
+   Navigation Styling
+========================= */
+
+nav{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    padding-right: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    color:rgb(0, 110, 255);
+}
+
+
+/* =========================
+   Grouping Selector
+========================= */
+
+h3,
+p{
+    line-height: 1.6;
+    color: #333;
+}
+/* Hide horizontal lines */
+
+hr{
+    display: none;
+}
+/* Space between sections */
+
+section{
+    margin-top: 30px;
+}
+footer{
+    text-align: center;
+    color: #555;
+}
+/* Link Styling */
+
+nav a:link{
+    color: darkblue;
+    text-decoration: none;
+}
+
+nav a:visited{
+    color: purple;
+}
+
+nav a:hover{
+    color: red;
+}
+
+nav a:active{
+    color: green;
+}
+
+
+/* Event List Styling */
+
+ul{
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+li{
+    padding: 8px;
+    margin: 5px;
+}
+/* =========================
+   Table Styling
+========================= */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* =========================
+   Table Headers
+========================= */
+
+th{
+    background-color: #004080;
+    color: white;
+    border: 2px solid black;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* =========================
+   Table Cells
+========================= */
+
+td{
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+    background-color: rgba(255,255,255,0.9);
+}
+
+/* =========================
+   Zebra Striping
+========================= */
+
+
+tr:nth-child(even){
+    background-color: #e6f2ff;
+}
+
+/* =========================
+   Event Cards
+========================= */
+
+.eventCard{
+    padding: 15px;
+}
+
+/* =========================
+   Gallery Images
+========================= */
+
+.galleryImage{
+    width: 250px;
+    height: 170px;
+    border: 3px solid #004080;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* =========================
+   Event Titles
+========================= */
+
+.eventCard h3{
+    margin-top: 10px;
+    color: #003366;
+}
+
+/* =========================
+   Event Descriptions
+========================= */
+
+.eventCard p{
+    margin-top: 5px;
+    color: #555;
+}
+/* =========================
+   Form Field Highlight
+========================= */
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: 3px solid orange;
+}
+.hiddenExample{
+    visibility: hidden;
+}
+
+.noneExample{
+    display: none;
+}
+/* =========================
+   Event Card Box Model
+========================= */
+
+.eventCard{
+    border: 2px solid gray;
+    padding: 20px;
+    margin: 15px;
+}
+
+/* =========================
+   Form Field Highlight
+========================= */
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline: 3px solid orange;
+}
+
+/* =========================
+   Visibility Example
+========================= */
+
+.hiddenExample{
+    visibility: hidden;
+}
+
+.noneExample{
+    display: none;
+}
+/* =========================
+   Community Bulletin
+========================= */
+
+#bulletin{
+    margin-top: 40px;
+}
+
+.newsArticle{
+
+    background-color: white;
+
+    padding: 20px;
+
+    border: 2px solid gray;
+
+    column-count: 2;
+
+    column-gap: 30px;
+
+    column-rule: 1px solid gray;
+
+    text-align: justify;
+
+    line-height: 1.8;
+}
+/* =========================
+   Responsive Design
+========================= */
+
+@media screen and (max-width:768px){
+
+    /* Navigation */
+
+    nav{
+        text-align:center;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    /* Header */
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    /* Form */
+
+    form{
+        width:90%;
+        padding:20px;
+    }
+
+    /* Images */
+
+    .galleryImage{
+        width:120px;
+        height:90px;
+    }
+
+    /* Bulletin */
+
+    .newsArticle{
+        column-count:1;
+    }
+
+    /* Table */
+
+    table{
+        width:100%;
+    }
+}
